@@ -1,0 +1,40 @@
+<svg width="460" height="115" viewBox="0 0 460 115" fill="none" xmlns="http://w3.org" shape-rendering="crispEdges">
+  <rect x="4" y="0" width="452" height="2" fill="#8B949E"/>
+  <rect x="4" y="113" width="452" height="2" fill="#8B949E"/>
+  <rect x="0" y="4" width="2" height="107" fill="#8B949E"/>
+  <rect x="458" y="4" width="2" height="107" fill="#8B949E"/>
+  <rect x="2" y="2" width="2" height="2" fill="#8B949E"/>
+  <rect x="456" y="2" width="2" height="2" fill="#8B949E"/>
+  <rect x="2" y="111" width="2" height="2" fill="#8B949E"/>
+  <rect x="456" y="111" width="2" height="2" fill="#8B949E"/>
+
+  <text x="18" y="24" font-family="'Courier New', Courier, monospace" font-size="13" font-weight="bold" fill="#8B949E" letter-spacing="1">MOST USED LANGUAGES</text>
+
+  <!-- TypeScript (45% -> 190px) -->
+  <rect x="18" y="36" width="188" height="16" fill="#6BA4FF"/>
+  <!-- Python (35% -> 148px) -->
+  <rect x="208" y="36" width="146" height="16" fill="#FFD166"/>
+  <!-- SQL / PostgreSQL (12% -> 51px) -->
+  <rect x="356" y="36" width="49" height="16" fill="#70E0A8"/>
+  <!-- HTML/CSS (8% -> 35px) -->
+  <rect x="407" y="36" width="35" height="16" fill="#FF8FA3"/>
+
+  <rect x="18" y="36" width="188" height="3" fill="#9CC2FF"/>
+  <rect x="208" y="36" width="146" height="3" fill="#FFE299"/>
+  <rect x="356" y="36" width="49" height="3" fill="#A3F0C8"/>
+  <rect x="407" y="36" width="35" height="3" fill="#FFB8C6"/>
+
+  <!-- Legend Row 1 -->
+  <rect x="18" y="68" width="10" height="10" fill="#6BA4FF"/>
+  <text x="34" y="77" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="bold" fill="#8B949E">TypeScript 45%</text>
+
+  <rect x="230" y="68" width="10" height="10" fill="#FFD166"/>
+  <text x="246" y="77" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="bold" fill="#8B949E">Python 35%</text>
+
+  <!-- Legend Row 2 -->
+  <rect x="18" y="88" width="10" height="10" fill="#70E0A8"/>
+  <text x="34" y="97" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="bold" fill="#8B949E">SQL 12%</text>
+
+  <rect x="230" y="88" width="10" height="10" fill="#FF8FA3"/>
+  <text x="246" y="97" font-family="'Courier New', Courier, monospace" font-size="12" font-weight="bold" fill="#8B949E">CSS/HTML 8%</text>
+</svg>
