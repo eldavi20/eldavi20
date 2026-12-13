@@ -1,5 +1,7 @@
 ## Hi, I'm Elliot 🪴
 
+[![Find me on LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/elliot-davis-dev/)](https://www.linkedin.com/in/elliot-davis-dev/)
+
 💻 Full-Stack Software Engineer
 
 🎓 B.S. in Software Engineering @ ASU
