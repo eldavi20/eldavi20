@@ -1,6 +1,6 @@
 ## Hi, I'm Elliot 🪴
 
-[![Find me on LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/elliot-davis-dev/)](https://www.linkedin.com/in/elliot-davis-dev/)
+[![Find me on LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/elliot-davis-dev/)](https://www.linkedin.com/in/elliot-davis-dev/) [![Find me on Stack Overflow](https://badges.aleen42.com/src/stackoverflow_flat_square_dfc.svg)](https://stackoverflow.com/users/28347723/elliot)
 
 💻 Full-Stack Software Engineer
 
